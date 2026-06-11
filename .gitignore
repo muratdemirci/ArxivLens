@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+# Project data (downloaded papers, vector DB)
+data/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
